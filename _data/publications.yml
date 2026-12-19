@@ -1,0 +1,161 @@
+# Publications, newest first. Rendered by _layouts/home.html.
+#
+#   id        anchor (#pub-<id>) used by the research cards
+#   venues    list of {name, type}; type: conf | journal | workshop | review | blog
+#   authors   plain text; "Sikai Li" is bolded automatically, "*" marks equal contribution
+#   media     file in images/teasers/; .mp4 plays as a muted loop, anything else is an image
+#   fit       cover (default, fills the frame) or contain (whole figure, for diagrams)
+#   links     list of {name, url}
+
+- id: dextutor
+  title: "DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies"
+  url: https://dextutor.github.io/
+  venues:
+    - {name: "Blog Post 2026", type: blog}
+  authors: "Junyi Cao*, Sikai Li*, Jaehoon Choi, Sanghyun Son, Zu Wang, Zhenjia Xu, Tsun-Hsuan Wang, Yufei Wang, Yi-Ling Qiao, Mingyu Ding, Chuang Gan"
+  media: dextutor.mp4
+  links:
+    - {name: Blog, url: "https://dextutor.github.io/"}
+  summary: "A coding agent writes a success check for a task, then a program that passes it. The verified program teaches a visuomotor policy for two five-finger hands, with no teleoperated demonstrations."
+
+- id: coordex
+  title: "CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation"
+  url: https://arxiv.org/abs/2606.23680
+  venues:
+    - {name: "RSS 2026 WCBM Workshop", type: workshop}
+  authors: "Sikai Li, Shuning Li, Zhenyu Wei, Yunchao Yao, Chenran Li, Mingyu Ding"
+  media: coordex.mp4
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2606.23680"}
+    - {name: Project, url: "https://skevinci.github.io/coordex/"}
+    - {name: Code, url: "https://github.com/Skevinci/CoorDex"}
+  summary: "A learning pipeline that turns high-dimensional body and dexterous-hand control into coordinated latent residual control, enabling high-DoF dexterous loco-manipulation on the move."
+
+- id: anybody
+  title: "AnyBody: Free-Form Whole-Body Humanoid Control from Arbitrary Keypoint Guidance"
+  url: https://arxiv.org/abs/2606.29209
+  venues:
+    - {name: "Under Review", type: review}
+  authors: "Shuning Li, Sikai Li, Jiachen Li, Mingyu Ding"
+  media: anybody.mp4
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2606.29209"}
+    - {name: Project, url: "https://hazel-hammer.github.io/anybody-project-page/"}
+    - {name: Code, url: "https://github.com/hazel-hammer/Anybody"}
+  summary: "A unified whole-body humanoid controller driven by an arbitrary subset of body keypoints chosen at deploy time."
+
+- id: handroid
+  title: "Handroid: Bridging Dexterous Hand and Humanoid"
+  url: https://arxiv.org/abs/2607.16187
+  venues:
+    - {name: "Under Review", type: review}
+  authors: "Ruogu Li, Chenyang Ma, Sikai Li, Zhenyu Wei, Yunchao Yao, Haochen Shi, C. Karen Liu, Shuran Song, Mingyu Ding"
+  media: handroid.mp4
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2607.16187"}
+    - {name: Project, url: "https://handroid.org/"}
+    - {name: CAD, url: "https://cad.onshape.com/documents/d3de21915f3c9cacc1887cf3/w/dc7c7b68235fdbb205f27505/e/8673167885a4e16e9b6c2791"}
+  summary: "A desktop-scale dual-embodiment robot that is both a humanoid and a dexterous hand: one reconfigurable 27-DoF body, 0.33 m tall and 2.05 kg."
+
+- id: dexverse
+  title: "DexVerse: A Modular Benchmark for Multi-Task, Multi-Embodiment Dexterous Manipulation"
+  url: https://arxiv.org/abs/2607.08751
+  venues:
+    - {name: "Under Review", type: review}
+  authors: "Yunchao Yao, Zhuxiu Xu, Tianqi Zhang, Zixian Liu, Sikai Li, Zhenyu Wei, Feng Chen, Dihong Huang, Kechang Wan, Chenyang Ma, Shuqi Zhao, Shenghua Gao, Masayoshi Tomizuka, Yi Ma, Mingyu Ding"
+  media: dexverse.mp4
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2607.08751"}
+    - {name: Project, url: "https://ycyao216.github.io/DexVerse.site/"}
+    - {name: Code, url: "https://github.com/ycyao216/DexVerse"}
+  summary: "100 tasks spanning grasping and relocation, articulated objects, tool use, bimanual coordination, non-prehensile and contact-rich control, and long-horizon multi-stage tasks."
+
+- id: dexcompose
+  title: "DexCompose: Reusing Dexterous Policies for Multi-Task Manipulation with a Single Hand"
+  url: https://arxiv.org/abs/2606.28323
+  venues:
+    - {name: "Under Review", type: review}
+  authors: "Dihong Huang, Zhenyu Wei, Zhuxiu Xu, Yunchao Yao, Sikai Li, Mingyu Ding"
+  media: dexcompose.mp4
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2606.28323"}
+    - {name: Project, url: "https://devon018.github.io/DexCompose-Webpage/"}
+    - {name: Code, url: "https://github.com/Devon018/DexCompose"}
+  summary: "A role-aware residual composition framework that reuses pretrained dexterous policies for multi-task manipulation through explicit finger-level action ownership."
+
+- id: sldprtnet
+  title: "SldprtNet: A Large-Scale Multimodal Dataset for CAD Generation in Language-Driven 3D Design"
+  url: https://arxiv.org/abs/2603.13098
+  venues:
+    - {name: "ICRA 2026", type: conf}
+  authors: "Ruogu Li, Sikai Li, Yao Mu, Mingyu Ding"
+  media: sldprtnet.jpg
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2603.13098"}
+  summary: "Over 242,000 industrial parts for semantic-driven CAD modeling, geometric deep learning, and training multimodal models for 3D design."
+
+- id: functasets
+  title: "Tactile Functasets: Neural Implicit Representations of Tactile Datasets"
+  url: https://arxiv.org/abs/2409.14592
+  venues:
+    - {name: "ICRA 2025", type: conf}
+  authors: "Sikai Li, Samanta Rodriguez, Yiming Dou, Andrew Owens, Nima Fazeli"
+  media: functasets.jpg
+  fit: contain
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2409.14592"}
+    - {name: Project, url: "https://www.mmintlab.com/tactile-functasets/"}
+    - {name: Code, url: "https://github.com/MMintLab/tactile_functasets"}
+  summary: "Neural implicit functions trained to reconstruct a tactile dataset, giving compact representations that capture the structure of the raw tactile images."
+
+- id: einstein
+  title: "Communication and Verification in LLM Agents towards Collaboration under Information Asymmetry"
+  url: https://arxiv.org/abs/2510.25595
+  venues:
+    - {name: "COLM 2026", type: conf}
+    - {name: "ICML 2025 MAS Workshop", type: workshop}
+  authors: "Run Peng*, Ziqiao Ma*, Amy Pang, Sikai Li, Zhang Xi-Jia, Yingzhuo Yu, Cristian-Paul Bara, Joyce Chai"
+  media: einstein.jpg
+  fit: contain
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2510.25595"}
+    - {name: Code, url: "https://github.com/Roihn/EinsteinPuzzles"}
+  summary: "LLM agents collaborating on a shared task under information asymmetry, where each agent holds different knowledge and skills."
+
+- id: orion
+  title: "Think, Act, and Ask: Open-World Interactive Personalized Robot Navigation"
+  url: https://arxiv.org/pdf/2310.07968
+  venues:
+    - {name: "ICRA 2024", type: conf}
+  authors: "Yinpei Dai, Run Peng, Sikai Li, Joyce Chai"
+  media: orion.jpg
+  fit: contain
+  links:
+    - {name: Paper, url: "https://arxiv.org/pdf/2310.07968"}
+    - {name: Video, url: "https://www.youtube.com/watch?v=rN5S8QIhhQc&ab_channel=UMichSLEDLab"}
+    - {name: Code, url: "https://github.com/sled-group/navchat"}
+  summary: "ORION uses large language models to make sequential decisions over perception, navigation and communication modules for personalized navigation."
+
+- id: imece
+  title: "An Adaptive Path Planning Approach for Digital Twin-Enabled Robot Arm Based on Inverse Kinematics and Deep Reinforcement Learning"
+  url: https://asmedigitalcollection.asme.org/IMECE/proceedings/IMECE2023/87608/V003T03A079/1195595
+  venues:
+    - {name: "IMECE 2023", type: conf}
+  authors: "Qi Zhou, Sikai Li, Jingbo Qu, Jin Wu, Haomiao Xu, Youyi Bi"
+  media: imece.jpg
+  fit: contain
+  links:
+    - {name: Paper, url: "https://asmedigitalcollection.asme.org/IMECE/proceedings/IMECE2023/87608/V003T03A079/1195595"}
+  summary: "Adaptive path planning for a robot arm in pick-and-place, combining inverse kinematics with deep reinforcement learning."
+
+- id: jmse
+  title: "Adaptive Robot Motion Planning for Smart Manufacturing Based on Digital Twin and Bayesian Optimization-Enhanced Reinforcement Learning"
+  url: https://www.novatechsetproofs.com/authors/ASME/MANU-24-1544.pdf
+  venues:
+    - {name: "Journal of Manufacturing Science and Engineering", type: journal}
+  authors: "Qi Zhou, Jin Wu, Boyan Li, Sikai Li, Bohan Feng, Jiangshan Liu, Youyi Bi"
+  media: jmse.jpg
+  fit: contain
+  links:
+    - {name: Paper, url: "https://www.novatechsetproofs.com/authors/ASME/MANU-24-1544.pdf"}
+  summary: "Switches between geometry-based and RL-based motion planning through real-time distance detection, which simplifies and speeds up RL training."

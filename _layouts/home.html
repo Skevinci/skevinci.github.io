@@ -1,0 +1,258 @@
+<!doctype html>
+{%- assign a = site.author -%}
+{%- assign h = site.data.home -%}
+{%- assign v = site.time | date: '%s' -%}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.title }}, {{ site.description }} at UNC Chapel Hill. Dexterous manipulation, agentic robotics and humanoid loco-manipulation.">
+  <meta name="author" content="{{ a.name }}">
+  <link rel="canonical" href="{{ site.url }}/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description }} at UNC Chapel Hill. Dexterous manipulation, agentic robotics and humanoid loco-manipulation.">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:image" content="{{ site.url }}/images/avatar.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@{{ a.twitter }}">
+  {%- if site.google_site_verification %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+  {%- endif %}
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+  <script>
+    (function () {
+      var t = null; try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,500;0,600;1,400&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&text=%E6%9D%8E%E6%80%9D%E6%A5%B7&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ v }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">
+  <link rel="manifest" href="{{ '/images/site.webmanifest' | relative_url }}">
+</head>
+<body>
+
+<header class="topbar on-dark">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#top">Sikai Li</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about-me">About</a>
+      <a href="#research">Research</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#service">Service</a>
+      <a href="#beyond">Beyond</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= Landing: demo reel ================= -->
+  <section class="landing" id="top">
+    <div class="reel" aria-hidden="true">
+      {%- for c in h.reel %}
+      <video muted playsinline {% if forloop.first %}class="is-on" preload="auto" src="{{ '/images/reel/' | append: c.file | append: '.mp4' | relative_url }}"{% else %}preload="none"{% endif %} poster="{{ '/images/reel/' | append: c.file | append: '.jpg' | relative_url }}" data-src="{{ '/images/reel/' | append: c.file | append: '.mp4' | relative_url }}" data-title="{{ c.title }}" data-src-label="{{ c.source }} · {{ c.kind }} · {{ c.speed }}" data-url="{{ c.url }}"></video>
+      {%- endfor %}
+    </div>
+    <div class="landing__scrim"></div>
+    <div class="wrap landing__inner">
+      <h1 class="landing__name">Sikai Li <span class="hero__cn" lang="zh-CN">李思楷</span></h1>
+      <p class="landing__tag">{{ h.tagline }}</p>
+      <ul class="links">
+        <li><a class="hero-link" href="mailto:{{ a.email }}">
+          <svg viewBox="0 0 24 24" class="stroke" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Email</a></li>
+        <li><a class="hero-link" href="{{ a.googlescholar }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Scholar</a></li>
+        <li><a class="hero-link" href="https://github.com/{{ a.github }}">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
+        <li><a class="hero-link" href="https://x.com/{{ a.twitter }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X</a></li>
+        <li><a class="hero-link" href="https://instagram.com/{{ a.instagram }}">
+          <svg viewBox="0 0 24 24" class="stroke" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" class="dot"/></svg>Instagram</a></li>
+      </ul>
+    </div>
+    <div class="wrap landing__foot">
+      <a class="landing__down" href="#about-me">About <span>↓</span></a>
+      {%- assign c0 = h.reel | first %}
+      <div class="reel-cap">
+        <div class="reel-cap__text" aria-live="off">
+          <span class="reel-cap__title">{{ c0.title }}</span>
+          <span class="reel-cap__src"><a href="{{ c0.url }}">{{ c0.source }} · {{ c0.kind }} · {{ c0.speed }}</a></span>
+          <span class="reel-dots">{% for c in h.reel %}<i{% if forloop.first %} class="is-on"{% endif %}></i>{% endfor %}</span>
+        </div>
+        <button class="reel-toggle" type="button" aria-label="Pause background video">
+          <svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx=".6"/><rect x="7.4" y="1.5" width="2.6" height="9" rx=".6"/></svg>
+          <svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.4 6z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= About ================= -->
+  <section class="section wrap" id="about-me">
+    <header class="sec-head"><h2>About</h2></header>
+    <div class="about">
+      <div class="about__bio">{{ content }}</div>
+      <figure class="about__photo">
+        <img src="{{ '/images/avatar.jpg' | relative_url }}" alt="Sikai Li with two cats" width="640" height="640" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= Research ================= -->
+  <section class="section wrap" id="research">
+    <header class="sec-head"><h2>Research</h2></header>
+    <p class="lede">{{ h.research.intro }}</p>
+    {%- for area in h.research.areas %}
+    <article class="area">
+      <div class="area__head">
+        <h3 class="area__title">{{ area.title }}</h3>
+      </div>
+      <div class="area__body">
+        <div class="area__text">{{ area.text | markdownify }}</div>
+        <p class="area__meta">
+          <span class="area__topics">{{ area.topics | join: " · " }}</span>
+          <span class="area__related">Related:
+          {%- for id in area.related -%}
+            {%- assign p = site.data.publications | where: "id", id | first -%}
+            {%- if p %} <a href="#pub-{{ p.id }}">{{ p.title | split: ":" | first }}</a>{% unless forloop.last %},{% endunless %}{% endif -%}
+          {%- endfor -%}
+          </span>
+        </p>
+      </div>
+      {%- if area.demos %}
+      {%- capture cols -%}{%- for d in area.demos -%}{{ d.aspect }}fr {% endfor -%}{%- endcapture %}
+      <div class="demos" style="grid-template-columns: {{ cols | strip }}">
+        {%- for d in area.demos %}
+        <figure class="demo" style="--ar: {{ d.aspect }}">
+          <a class="demo__media" href="{{ d.url }}" style="aspect-ratio: {{ d.aspect }}" aria-label="{{ d.title }} ({{ d.source }})">
+            <video muted loop playsinline preload="none" poster="{{ '/images/demos/' | append: d.file | append: '.jpg' | relative_url }}" data-src="{{ '/images/demos/' | append: d.file | append: '.mp4' | relative_url }}"></video>
+            <span class="demo__speed">{{ d.speed }}</span>
+          </a>
+          <figcaption><span class="demo__title">{{ d.title }}</span><span class="demo__src">{{ d.source }} · {{ d.kind }}</span></figcaption>
+        </figure>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </section>
+
+  <!-- ================= News ================= -->
+  <section class="section wrap" id="news">
+    <header class="sec-head"><h2>News</h2></header>
+    <ul class="news">
+      {%- for n in site.data.news %}
+      <li><time>{{ n.date }}</time><div>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</div></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <!-- ================= Publications ================= -->
+  <section class="section wrap" id="publications">
+    <span id="-publications" class="compat-anchor"></span>
+    <header class="sec-head"><h2>Publications</h2></header>
+    <p class="note">* equal contribution</p>
+    <div class="pubs">
+      {%- for p in site.data.publications %}
+      {%- assign ext = p.media | split: "." | last -%}
+      {%- assign base = p.media | split: "." | first -%}
+      {%- capture authors -%}{{ p.authors | replace: "*", "<sup>*</sup>" | replace: "Sikai Li", "<strong>Sikai Li</strong>" }}{%- endcapture -%}
+      <article class="pub" id="pub-{{ p.id }}">
+        <a class="pub__media{% if p.fit == 'contain' %} is-contain{% endif %}" href="{{ p.url }}" tabindex="-1" aria-hidden="true">
+          {%- if ext == "mp4" %}
+          <video muted loop playsinline preload="none" poster="{{ '/images/teasers/' | append: base | append: '.jpg' | relative_url }}" data-src="{{ '/images/teasers/' | append: p.media | relative_url }}"></video>
+          {%- else %}
+          <img src="{{ '/images/teasers/' | append: p.media | relative_url }}" alt="" loading="lazy">
+          {%- endif %}
+        </a>
+        <div class="pub__body">
+          <div class="venues">{% for ven in p.venues %}<span class="venue venue--{{ ven.type }}">{{ ven.name }}</span>{% endfor %}</div>
+          <h3 class="pub__title"><a href="{{ p.url }}">{{ p.title }}</a></h3>
+          <p class="pub__authors">{{ authors }}</p>
+          <p class="pub__summary">{{ p.summary }}</p>
+          <p class="pub__links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <!-- ================= Experience ================= -->
+  <section class="section wrap" id="experience">
+    <span id="-educations" class="compat-anchor"></span>
+    <span id="-internships-and-research-experience" class="compat-anchor"></span>
+    <header class="sec-head"><h2>Education &amp; Experience</h2></header>
+    <div class="cv">
+      <div class="cv__col">
+        <h3 class="cv__heading">Education</h3>
+        <ol class="timeline">
+          {%- for e in h.education %}
+          <li><time>{{ e.date }}</time><p class="tl__title">{{ e.title }}</p><p class="tl__org">{{ e.org }}</p></li>
+          {%- endfor %}
+        </ol>
+      </div>
+      <div class="cv__col">
+        <h3 class="cv__heading">Research &amp; Industry</h3>
+        <ol class="timeline">
+          {%- for e in h.experience %}
+          <li><time>{{ e.date }}</time><p class="tl__title">{{ e.org }}</p><div class="tl__org">{{ e.text | markdownify | remove: '<p>' | remove: '</p>' }}</div></li>
+          {%- endfor %}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Service ================= -->
+  <section class="section wrap" id="service">
+    <header class="sec-head"><h2>Service</h2></header>
+    <ul class="rows">
+      {%- for s in h.service %}
+      <li><span class="rows__key">{{ s.role }}</span><div>{{ s.text }}</div></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <!-- ================= Beyond research ================= -->
+  <section class="section wrap" id="beyond">
+    <span id="-hobbies" class="compat-anchor"></span>
+    <header class="sec-head"><h2>Beyond Research</h2></header>
+    <ul class="rows">
+      {%- for b in h.beyond %}
+      <li><span class="rows__key">{{ b.label }}</span><div>
+        {%- if b.progress %}
+        {%- assign pct = b.progress.value | times: 100 | divided_by: b.progress.total %}
+        <span class="parks"><span class="parks__num">{{ b.progress.value }}<span>/{{ b.progress.total }}</span></span> {{ b.progress.label }}<span class="parks__bar" aria-hidden="true"><span style="width: {{ pct }}%"></span></span></span>
+        {%- endif %}
+        {{ b.text }}</div></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+</main>
+
+<footer class="footer wrap">
+  <div class="footer__inner">
+    <p>© {{ site.time | date: '%Y' }} Sikai Li · Last updated {{ site.time | date: '%B %Y' }}</p>
+    <p><a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+
+<script src="{{ '/assets/js/home.js' | relative_url }}?v={{ v }}" defer></script>
+</body>
+</html>

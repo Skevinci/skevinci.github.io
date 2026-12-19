@@ -1,0 +1,91 @@
+# Sections of the home page other than the bio (_pages/about.md),
+# news (_data/news.yml) and publications (_data/publications.yml).
+# Every "text" field is Markdown.
+
+# Landing screen: the line under the name and the background reel
+# (images/reel/<file>.mp4 + .jpg, 1280x720, played in this order).
+# Speeds are the ones the DexTutor blog shows for the same clips.
+tagline: "Ph.D. Student · UNC Chapel Hill"
+reel:
+  - {file: juggle, title: "Juggle three balls, then hold all three", source: "DexTutor", kind: "sim", speed: "3× → 1× → 0.25×", url: "https://dextutor.github.io/"}
+  - {file: table-bussing, title: "Clear the table: food, paper, dishes and cutlery", source: "DexTutor", kind: "sim", speed: "4×", url: "https://dextutor.github.io/"}
+  - {file: coordex-walkgrab, title: "Walk to the table and grab a bottle", source: "CoorDex", kind: "real", speed: "1×", url: "https://skevinci.github.io/coordex/"}
+  - {file: flashlight, title: "Load batteries into a flashlight and switch it on", source: "DexTutor", kind: "sim", speed: "1–12×", url: "https://dextutor.github.io/"}
+  - {file: coordex-walkpickturn, title: "Pick up an orange and turn around", source: "CoorDex", kind: "real", speed: "1×", url: "https://skevinci.github.io/coordex/"}
+  - {file: lunchbox, title: "Pack a lunchbox with a spatula and chopsticks", source: "DexTutor", kind: "sim", speed: "3–14×", url: "https://dextutor.github.io/"}
+  - {file: coin-roll, title: "Roll a coin across the knuckles", source: "DexTutor", kind: "sim", speed: "1×", url: "https://dextutor.github.io/"}
+  - {file: multiplying-balls, title: "Multiplying balls: one ball becomes two, then one again", source: "DexTutor", kind: "sim", speed: "0.03–3×", url: "https://dextutor.github.io/"}
+
+research:
+  intro: "My robotics research focuses on dexterity and reliability."
+  areas:
+    - title: "Agentic robotics for dexterous manipulation"
+      text: "Frontier agents keep getting stronger, and I look for ways of doing robot learning whose results improve as these models improve, rather than being replaced by them. In dexterous manipulation, this means handing agents the steps that used to need human effort: building simulations from real scenes and transferring the learned skills back to the robot (real-to-sim-to-real), and writing and checking programs that control the robot or teach a visuomotor policy (code as policy)."
+      topics: ["Dexterous manipulation", "Real2Sim2Real", "Code as Policy"]
+      related: [dextutor, dexverse]
+      # Demo clips in images/demos/ (name.mp4 + poster name.jpg). aspect: width/height of the clip.
+      demos:
+        - {file: light-bulb, aspect: 1.778, title: "Screw a light bulb into its socket", source: "DexTutor", kind: "sim", speed: "2–30×", url: "https://dextutor.github.io/"}
+        - {file: pen-spin, aspect: 1.778, title: "Spin a pen with the fingers of one hand", source: "DexTutor", kind: "sim", speed: "5×", url: "https://dextutor.github.io/"}
+        - {file: table-bussing, aspect: 1.778, title: "Clear the table with both hands", source: "DexTutor", kind: "sim", speed: "4×", url: "https://dextutor.github.io/"}
+    - title: "Humanoid dexterous loco-manipulation"
+      text: "How locomotion and dexterous manipulation combine on a humanoid: learning whole-body control in which the legs and torso position the hands while the hands are working, so that walking, reaching and grasping happen as one continuous motion."
+      topics: ["Locomotion", "Dexterous hands", "Whole-body control"]
+      related: [coordex, anybody, handroid]
+      demos:
+        - {file: coordex-walkgrab, aspect: 1.778, title: "Walk to the table and grab a bottle", source: "CoorDex", kind: "real", speed: "1×", url: "https://skevinci.github.io/coordex/"}
+        - {file: coordex-walkpickturn, aspect: 1.778, title: "Pick up an orange and turn around", source: "CoorDex", kind: "real", speed: "1×", url: "https://skevinci.github.io/coordex/"}
+        - {file: handroid-pushup, aspect: 1.778, title: "Push-ups in humanoid mode", source: "Handroid", kind: "real", speed: "1×", url: "https://handroid.org/"}
+
+education:
+  - date: "2025.08 – Now"
+    title: "Ph.D. in Computer Science"
+    org: "University of North Carolina at Chapel Hill"
+  - date: "2022.08 – 2024.05"
+    title: "B.S.E. in Computer Science & Engineering"
+    org: "University of Michigan"
+  - date: "2020.09 – 2025.08"
+    title: "B.S.E. in Electrical & Computer Engineering"
+    org: "Shanghai Jiao Tong University"
+
+experience:
+  - date: "2026.05 – Now"
+    org: "Genesis AI"
+    text: "Research intern, mentored by [Zhenjia Xu](https://zhenjiaxu.com/)."
+  - date: "2024.09 – 2025.06"
+    org: "Cognitive Computation Group, University of Pennsylvania"
+    text: "Advised by [Prof. Dan Roth](https://www.cis.upenn.edu/~danroth/), mentored by [Siyi Liu](https://liusiyi641.github.io/)."
+  - date: "2024.05 – 2024.09"
+    org: "Fluent Robotics Lab, University of Michigan"
+    text: "Advised by [Prof. Christoforos Mavrogiannis](https://chrismavrogiannis.com/)."
+  - date: "2024.05 – 2024.09"
+    org: "MMint Lab, University of Michigan"
+    text: "Advised by [Prof. Nima Fazeli](https://www.mmintlab.com/people/nima-fazeli/)."
+  - date: "2023.05 – 2024.07"
+    org: "SLED Lab, University of Michigan"
+    text: "Advised by [Prof. Joyce Chai](https://web.eecs.umich.edu/~chaijy/), mentored by [Ziqiao Ma](https://mars-tin.github.io/) and [Yinpei Dai](https://yinpeidai.github.io/)."
+  - date: "2021.11 – 2023.02"
+    org: "DIDIS Lab, Shanghai Jiao Tong University"
+    text: "Advised by [Prof. Youyi Bi](https://sites.ji.sjtu.edu.cn/youyibi/people/)."
+  - date: "2022.06 – 2022.09"
+    org: "Southwest Securities Co., Ltd."
+    text: "Research and Development Center, Shanghai."
+
+service:
+  - role: "Journal Reviewer"
+    text: "IEEE Robotics and Automation Letters (RA-L)"
+  - role: "Conference Reviewer"
+    text: "ICRA, IROS, CoRL, ECCV, WACV"
+  - role: "Teaching Assistant"
+    text: "COMP 790-192 Embodied and Agentic AI, UNC, Spring 2026"
+
+beyond:
+  - label: "Travel"
+    text: "Road trips, national parks and wildlife, bears especially. Favorites so far: Mt. Rainier and Bryce Canyon."
+    progress: {value: 32, total: 63, label: "U.S. National Parks"}
+  - label: "Soccer"
+    text: "Liverpool supporter 🔴🐔"
+  - label: "Gaming"
+    text: "League of Legends → Apex Legends (Master, Season 17) → Valorant (Ascendant 💚, Episode 7 Act 3)"
+  - label: "Food"
+    text: "A big fan of Cantonese cuisine."

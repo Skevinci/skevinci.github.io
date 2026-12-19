@@ -1,0 +1,52 @@
+# Site settings. Restart `jekyll serve` after editing this file.
+title                    : "Sikai Li"
+description              : "Ph.D. Student"
+url                      : "https://skevinci.github.io"
+baseurl                  : ""   # keep empty: user site served from the root
+repository               : "Skevinci/skevinci.github.io"
+
+google_site_verification : "LQkYxFxAi0Okjh6DUJKBeOGwqKwfg5UUwf37p3gV5Q4"
+
+# Used by _layouts/home.html (hero links, page metadata)
+author:
+  name             : "Sikai Li"
+  email            : "sikaili@cs.unc.edu"
+  googlescholar    : "https://scholar.google.com/citations?user=QCicMjMAAAAJ&hl=en"
+  github           : "Skevinci"
+  twitter          : "Ske_Vinci"
+  instagram        : "skevin_li"
+
+include:
+  - _pages
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - run_server.sh
+  - vendor
+  - .bundle
+  - .sass-cache
+  - .jekyll-cache
+
+encoding: "utf-8"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: home
+
+permalink: /:categories/:title/
+timezone: America/New_York
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from
